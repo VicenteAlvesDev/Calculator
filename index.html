@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculadora">
+    <output id="visor" aria-live="polite">0</output>
+    <div class="teclas">
+      <button data-acao="limpar" class="funcao duplo">Limpar</button>
+      <button data-acao="apagar" class="funcao" aria-label="Apagar">⌫</button>
+      <button data-operador="/" class="operador">÷</button>
+      <button data-digito="7">7</button>
+      <button data-digito="8">8</button>
+      <button data-digito="9">9</button>
+      <button data-operador="*" class="operador">×</button>
+      <button data-digito="4">4</button>
+      <button data-digito="5">5</button>
+      <button data-digito="6">6</button>
+      <button data-operador="-" class="operador">−</button>
+      <button data-digito="1">1</button>
+      <button data-digito="2">2</button>
+      <button data-digito="3">3</button>
+      <button data-operador="+" class="operador">+</button>
+      <button data-digito="0" class="duplo">0</button>
+      <button data-acao="ponto" id="ponto">.</button>
+      <button data-acao="igual" class="igual">=</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
